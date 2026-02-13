@@ -25,7 +25,7 @@
 
 <h2>Tech Stack</h2>
 
-<div  style="max-width: 900px; margin: 0 auto;">
+<div style="max-width: 900px; margin: 0 auto;">
 
 ### Frontend
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,next,tailwind,bootstrap)](https://skillicons.dev)
@@ -34,7 +34,7 @@
 [![My Skills](https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,postgres,prisma,mongodb,redis)](https://skillicons.dev)
 
 ### DevOps & Tools
-[![My Skills](https://skillicons.dev/icons?i=git,github,docker,aws,nginx,postman,vercel)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github)](https://skillicons.dev)
 
 </div>
 
@@ -89,4 +89,3 @@
 ![](https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&customColorList=0:0a192f,100:172a45&section=footer&fontAlign=50&fontAlignY=65&desc=Thanks%20for%20visiting!&descAlign=50&descAlignY=50&animation=fadeIn)
 
 </div>
-
